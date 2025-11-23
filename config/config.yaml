@@ -1,0 +1,12 @@
+model:
+  encoder: "efficientnet_b0"
+  decoder_channels: [256, 128, 64, 32]
+  output_channels: 1
+  pretrained: true
+training:
+  batch_size: 8
+  epochs: 30
+  learning_rate: 0.0001
+  loss: "scale_invariant"
+data:
+  image_size: 256
